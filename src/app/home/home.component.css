@@ -1,0 +1,45 @@
+:host {
+  display: block;
+  height: 100%;
+}
+
+.home-page {
+  min-height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f8fafc;
+  padding: 2rem;
+}
+
+.home-card {
+  width: 100%;
+  max-width: 48rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 1.5rem;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.2);
+  padding: 2.5rem;
+}
+
+.home-label {
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+.home-card h1 {
+  margin: 0 0 1rem;
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.home-card p {
+  margin: 0;
+  font-size: 1.125rem;
+  line-height: 1.8;
+  color: #475569;
+}

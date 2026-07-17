@@ -1,0 +1,7 @@
+:host {
+  display: block;
+}
+
+.active-menu {
+  @apply bg-white text-blue-600 shadow-md;
+}
