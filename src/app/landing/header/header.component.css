@@ -2,6 +2,13 @@
   display: block;
 }
 
-.active-menu {
-  @apply bg-white text-blue-600 shadow-md;
+.active-link{
+  color: #F4C542;
+  border-bottom: 2px solid #F4C542;
+}
+.header-main-block{
+  background-color: #0F172A !important;
+}
+nav a:hover {
+  color: #FFD166;
 }
