@@ -13,19 +13,30 @@ export const routes: Routes = [
     loadComponent: () =>
       import('./pages/login/login').then(m => m.Login)
   },
-
   {
-    path: 'dashboard',
+    path: '',
     loadComponent: () =>
-      import('./pages/dashboard/dashboard').then(m => m.Dashboard)
-  },
+      import('./layout/main-layout/main-layout')
+        .then(c => c.MainLayout),
 
-  {
-    path: 'tracking',
-    loadComponent: () =>
-      import('./pages/tracking/tracking').then(m => m.Tracking)
-  },
+    children: [
 
+      {
+        path: 'dashboard',
+        loadComponent: () =>
+          import('./pages/dashboard/dashboard')
+            .then(c => c.Dashboard)
+      },
+
+      {
+        path: 'tracking',
+        loadComponent: () =>
+          import('./pages/tracking/tracking')
+            .then(c => c.Tracking)
+      }
+
+    ]
+  },
   {
     path: 'customer/:token',
     loadComponent: () =>
