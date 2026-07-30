@@ -1,0 +1,53 @@
+<div class="login-container">
+
+  <mat-card class="login-card">
+
+    <h1>Live Location Tracker</h1>
+
+    <h3>Welcome Back</h3>
+
+    <form [formGroup]="loginForm" (ngSubmit)="login()">
+
+      <mat-form-field appearance="outline" class="full-width">
+
+        <mat-label>Email</mat-label>
+
+        <input
+          matInput
+          formControlName="email">
+
+      </mat-form-field>
+
+      <mat-form-field appearance="outline" class="full-width">
+
+        <mat-label>Password</mat-label>
+
+        <input
+          matInput
+          type="password"
+          formControlName="password">
+
+      </mat-form-field>
+
+      <mat-checkbox formControlName="remember">
+
+        Remember Me
+
+      </mat-checkbox>
+
+      <br><br>
+
+      <button
+      mat-raised-button
+      color="primary"
+      class="full-width">
+
+      LOGIN
+
+      </button>
+
+    </form>
+
+  </mat-card>
+
+</div>
