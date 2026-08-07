@@ -32,7 +32,7 @@ export const routes: Routes = [
         path: 'tracking',
         loadComponent: () =>
           import('./pages/tracking/tracking')
-            .then(c => c.Tracking)
+            .then(c => c.TrackingComponent)
       }
 
     ]
